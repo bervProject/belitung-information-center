@@ -10,24 +10,24 @@
     "@jridgewell/gen-mapping" "^0.3.5"
     "@jridgewell/trace-mapping" "^0.3.24"
 
-"@angular-devkit/architect@0.2203.0", "@angular-devkit/architect@>= 0.2200.0 < 0.2300.0", "@angular-devkit/architect@^0.2203.0":
-  version "0.2203.0"
-  resolved "https://registry.yarnpkg.com/@angular-devkit/architect/-/architect-0.2203.0.tgz#34df6a9827abf431264800687fb4a6c7fe2faa31"
-  integrity sha512-pnLupy97/gcfxjSanEDSmK6W+SUlGxdpehbR/kl6PWsHyIOQI9gDwMDNv79jHw1JRyF0QGd+oYrg55l16BKDuw==
+"@angular-devkit/architect@0.2203.2", "@angular-devkit/architect@>= 0.2200.0 < 0.2300.0", "@angular-devkit/architect@^0.2203.2":
+  version "0.2203.2"
+  resolved "https://registry.yarnpkg.com/@angular-devkit/architect/-/architect-0.2203.2.tgz#4c93c5a169ffb26744f0f7326f27e344181070c4"
+  integrity sha512-son/ucN5XsptpxPBe1KwPgGliA42RVsauiJB/SJdKOZOSGWufCnVuBfvpjy/iSJdeKO5QyLxuEGgsSCMhIvhfA==
   dependencies:
-    "@angular-devkit/core" "22.3.0"
+    "@angular-devkit/core" "22.3.2"
     rxjs "7.8.2"
 
-"@angular-devkit/build-angular@^22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@angular-devkit/build-angular/-/build-angular-22.3.0.tgz#23352551a93c6f398c8a0df555cdf14411b557f8"
-  integrity sha512-cx5Ew8DvzQzSflYbJB4IAn1OLsyeDW7k89k2ux6g7n6HdEpU7DqVdF8hfLbA5TaHmtxEQalOk01l5Vk4y9AHlw==
+"@angular-devkit/build-angular@^22.3.2":
+  version "22.3.2"
+  resolved "https://registry.yarnpkg.com/@angular-devkit/build-angular/-/build-angular-22.3.2.tgz#203d06ab9839478a1a2f1dca5c78e165c771b0f1"
+  integrity sha512-pkQt8I2FQuIx5cHeSq3coJgSmhYcTCpVFDhWlwLYtgh36yiaSQgKcKt43QlP6yIBiKn7g4IHAp8LD8phUZDTIQ==
   dependencies:
     "@ampproject/remapping" "2.3.0"
-    "@angular-devkit/architect" "0.2203.0"
-    "@angular-devkit/build-webpack" "0.2203.0"
-    "@angular-devkit/core" "22.3.0"
-    "@angular/build" "22.3.0"
+    "@angular-devkit/architect" "0.2203.2"
+    "@angular-devkit/build-webpack" "0.2203.2"
+    "@angular-devkit/core" "22.3.2"
+    "@angular/build" "22.3.2"
     "@babel/core" "8.1.0"
     "@babel/generator" "8.1.0"
     "@babel/helper-annotate-as-pure" "8.0.0"
@@ -38,7 +38,7 @@
     "@babel/preset-env" "8.0.7"
     "@babel/runtime" "8.1.0"
     "@discoveryjs/json-ext" "1.1.0"
-    "@ngtools/webpack" "22.3.0"
+    "@ngtools/webpack" "22.3.2"
     ansi-colors "4.1.3"
     autoprefixer "10.6.2"
     babel-loader "10.1.1"
@@ -78,12 +78,12 @@
   optionalDependencies:
     esbuild "0.28.2"
 
-"@angular-devkit/build-webpack@0.2203.0":
-  version "0.2203.0"
-  resolved "https://registry.yarnpkg.com/@angular-devkit/build-webpack/-/build-webpack-0.2203.0.tgz#5f570405ec8e2fb231474688d09935ea79427046"
-  integrity sha512-Of0SZSc7g1JzSpTFF1+20oCWID6rZaqyOyVHDTRKkwCCT2RW2/r3ec8VzO1TG7MUVpUsM2MnvfOe0axCAmaHqg==
+"@angular-devkit/build-webpack@0.2203.2":
+  version "0.2203.2"
+  resolved "https://registry.yarnpkg.com/@angular-devkit/build-webpack/-/build-webpack-0.2203.2.tgz#0381c567d4523e183c999ab50579ee52771d929f"
+  integrity sha512-4vSTGkPhdOzIW2e96vRGiW6ky2JCpvw29Jd2olYcr3sCk2yWwBdNuliMU6LRbMkljlZpDQNgYvRn14tCJcc7MA==
   dependencies:
-    "@angular-devkit/architect" "0.2203.0"
+    "@angular-devkit/architect" "0.2203.2"
     rxjs "7.8.2"
 
 "@angular-devkit/core@20.3.17", "@angular-devkit/core@^20.0.0":
@@ -98,10 +98,10 @@
     rxjs "7.8.2"
     source-map "0.7.6"
 
-"@angular-devkit/core@22.3.0", "@angular-devkit/core@>= 22.0.0 < 23.0.0", "@angular-devkit/core@^22.0.7":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@angular-devkit/core/-/core-22.3.0.tgz#15fb6c95cccf37e945829414b31418c4d980b34d"
-  integrity sha512-6/qXIYkzxO7KXxSD6FSuD8rfCKsMvXPhB9hpWFTtLvacuFtyWMazqnEqUZuFz2oK1qanvcvNkmbZO+6WVzqLJA==
+"@angular-devkit/core@22.3.2", "@angular-devkit/core@>= 22.0.0 < 23.0.0", "@angular-devkit/core@^22.0.7":
+  version "22.3.2"
+  resolved "https://registry.yarnpkg.com/@angular-devkit/core/-/core-22.3.2.tgz#9997110081445aff66ab493db0c383bcd15c003e"
+  integrity sha512-rW1EeSbNgwbGYImQ0VKjDzYrgUyYRoWwT40brQa0k7WMFZgtpSsHkI9YX9NuNTp3/BfNkIA3unXjc3UCz5Q10A==
   dependencies:
     ajv "8.20.0"
     ajv-formats "3.0.1"
@@ -121,12 +121,12 @@
     ora "8.2.0"
     rxjs "7.8.2"
 
-"@angular-devkit/schematics@22.3.0", "@angular-devkit/schematics@^22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@angular-devkit/schematics/-/schematics-22.3.0.tgz#aafda06ec4aa7b5fd82f3723d7f7458589e68bfb"
-  integrity sha512-+g8v7Kh6GMirUslVz1cumWkVMJ22Zr0Id1SkE6DOK3fsvqi8WeyTXe+Lh/m365lrBsPjBES+FAjjroZFvpmz+A==
+"@angular-devkit/schematics@22.3.2", "@angular-devkit/schematics@^22.3.2":
+  version "22.3.2"
+  resolved "https://registry.yarnpkg.com/@angular-devkit/schematics/-/schematics-22.3.2.tgz#36b15b1955dc7110bb318a8c926a364cb0b0c7d6"
+  integrity sha512-709/N4q0WmPl26y1XQK+D3UrlL8BW/dXH7Ys7PZpdibefRVL6WMEisa5XyequPtUENVSDrX4AlHVwnG9LPEHjg==
   dependencies:
-    "@angular-devkit/core" "22.3.0"
+    "@angular-devkit/core" "22.3.2"
     jsonc-parser "3.3.1"
     magic-string "1.4.5"
     ora "10.0.0"
@@ -191,13 +191,13 @@
   dependencies:
     "@angular-eslint/bundled-angular-compiler" "22.9.0"
 
-"@angular/build@22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@angular/build/-/build-22.3.0.tgz#8bbee9a3689993476d48b15e1fa821b124ec01b7"
-  integrity sha512-bK0mE3prKvEu6UOAJOI9U8QYSZ2aS3CejAd60K+IjxrVPeCLKUz14BuTsWgL3ETW7wXnj+X/GrRAcGmpPR/YdA==
+"@angular/build@22.3.2":
+  version "22.3.2"
+  resolved "https://registry.yarnpkg.com/@angular/build/-/build-22.3.2.tgz#35c6e7877abb2e306d545fd04f8cdb12aa8aab43"
+  integrity sha512-K23zzJaXbW9+4xNd/oax5D82yfELwOe/Wbz1vtZqqMugBveVoZ0oqVwsDjogL3BazNa8ULeKgCDBx83elcUdPg==
   dependencies:
     "@ampproject/remapping" "2.3.0"
-    "@angular-devkit/architect" "0.2203.0"
+    "@angular-devkit/architect" "0.2203.2"
     "@babel/core" "8.1.0"
     "@inquirer/confirm" "6.4.0"
     "@parcel/watcher" "2.6.0"
@@ -228,18 +228,18 @@
     "@oxc-parser/binding-wasm32-wasi" "0.158.0"
     lmdb "3.5.9"
 
-"@angular/cli@^22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@angular/cli/-/cli-22.3.0.tgz#8971fb1bbe2a92dec04f0392db6009eb7d89f9a0"
-  integrity sha512-3nKo+5JvcMTJTI472WGV66x+rAgU5pTdbjJYgGT8CWi+7QCwhu5DCqNP8aWpfW4PcJeaRVul+P9yyLZfynT/ag==
+"@angular/cli@^22.3.2":
+  version "22.3.2"
+  resolved "https://registry.yarnpkg.com/@angular/cli/-/cli-22.3.2.tgz#57e3b8cf13a2acda2df7f73a35f2484d463cfe77"
+  integrity sha512-PLNATH/Dnd9Tx/AzjYH6eFm3/mpk3rukNOxlgA+n8xmYTPeDvsYqR37yAY7/RzJn07QDapMS1ovYdy6TOcVLpQ==
   dependencies:
-    "@angular-devkit/architect" "0.2203.0"
-    "@angular-devkit/core" "22.3.0"
-    "@angular-devkit/schematics" "22.3.0"
+    "@angular-devkit/architect" "0.2203.2"
+    "@angular-devkit/core" "22.3.2"
+    "@angular-devkit/schematics" "22.3.2"
     "@inquirer/prompts" "8.8.0"
     "@listr2/prompt-adapter-inquirer" "4.3.4"
     "@modelcontextprotocol/server" "2.4.0"
-    "@schematics/angular" "22.3.0"
+    "@schematics/angular" "22.3.2"
     jsonc-parser "3.3.1"
     listr2 "11.4.1"
     npm-package-arg "14.0.0"
@@ -248,17 +248,17 @@
     yargs "18.2.0"
     zod "4.6.7"
 
-"@angular/common@^22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@angular/common/-/common-22.3.0.tgz#a25a55f085e0b4ce3a2b1b88b8290978d8c51688"
-  integrity sha512-bM49PPn/W1GaW9dqqS3n+JfQ7q3Jz7/gBFQV3t6hY45dPYyTcWW0WupM4QLuPWMrcYVRCc2+VnZt7Wihuqx1xQ==
+"@angular/common@^22.3.4":
+  version "22.3.4"
+  resolved "https://registry.yarnpkg.com/@angular/common/-/common-22.3.4.tgz#8844ffb77b41768d3d282f4a2a87ee26a24bd096"
+  integrity sha512-nivKOQs7Pq7uGhhGm06C8lgGxsbHHXocwNoMLnFeQwgMgr32oIvDyHBW06EOA31L1SDnea3a6mRbFWW4wo0n1A==
   dependencies:
     tslib "^2.3.0"
 
-"@angular/compiler-cli@^22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@angular/compiler-cli/-/compiler-cli-22.3.0.tgz#54634872cf77239a37e0512fa975463a3e953bd5"
-  integrity sha512-eSBIg9CdJL7CQhLbNFBKrZw2bFJx9USBi4b6aXaiiLb2/i17qXXuqXkX4pM61JSeAREDEM9tNWteDLLQQovAjg==
+"@angular/compiler-cli@^22.3.4":
+  version "22.3.4"
+  resolved "https://registry.yarnpkg.com/@angular/compiler-cli/-/compiler-cli-22.3.4.tgz#0baa6300f6024402357bb002fa79913f2709ae10"
+  integrity sha512-XKdPDdLgSh93nMfvn91OdvMppUfsVFjXa+TqYc6a1JWKUfe/wOT3jOBwytBOsIUFXpqdm2AQzaxuuXJgfP/JFQ==
   dependencies:
     "@babel/core" "8.1.0"
     "@jridgewell/sourcemap-codec" "^1.6.0"
@@ -274,10 +274,10 @@
   resolved "https://registry.yarnpkg.com/@angular/compiler/-/compiler-9.0.0.tgz#87e0bef4c369b6cadae07e3a4295778fc93799d5"
   integrity sha512-ctjwuntPfZZT2mNj2NDIVu51t9cvbhl/16epc5xEwyzyDt76pX9UgwvY+MbXrf/C/FWwdtmNtfP698BKI+9leQ==
 
-"@angular/compiler@^22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@angular/compiler/-/compiler-22.3.0.tgz#556a1bf9d26fc4070149b761d0df24366c22b7b1"
-  integrity sha512-a01VbJm4MANutGvsoBIlFl7oej5V67WEmGWhnd6eLZIAat5DyDLFuKD5++l+yHhZx1BaIvOCooyPgAbIEpb64g==
+"@angular/compiler@^22.3.4":
+  version "22.3.4"
+  resolved "https://registry.yarnpkg.com/@angular/compiler/-/compiler-22.3.4.tgz#304e9dbaae81f9efa908fc4320641fe645a472cf"
+  integrity sha512-CRW1Ce7HFJzW35JHdK5YDwbvKN8I3sFs8liGN/eAWVqqWr9goCDKGRm6TRtRlmTHWNJhfsjkBhGDKIF9hM8prQ==
   dependencies:
     tslib "^2.3.0"
 
@@ -286,45 +286,45 @@
   resolved "https://registry.yarnpkg.com/@angular/core/-/core-9.0.0.tgz#227dc53e1ac81824f998c6e76000b7efc522641e"
   integrity sha512-6Pxgsrf0qF9iFFqmIcWmjJGkkCaCm6V5QNnxMy2KloO3SDq6QuMVRbN9RtC8Urmo25LP+eZ6ZgYqFYpdD8Hd9w==
 
-"@angular/core@^22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@angular/core/-/core-22.3.0.tgz#bbedf91e4d31e01353ec1e049364d03ec6aa3733"
-  integrity sha512-wGXoO1eiBa5xPF7Y+Vm9eVj7W7x7drRv3StF2HubXX6l/osaIxeQc9ewaHaWl/teywr/LlGblu5ClKE65wF0Zw==
+"@angular/core@^22.3.4":
+  version "22.3.4"
+  resolved "https://registry.yarnpkg.com/@angular/core/-/core-22.3.4.tgz#4cf6262a2d33e762f9928978f0689eacbe783a4f"
+  integrity sha512-j6TCDtgMzSEir749yvJocIWK/x+OEPDrdZ2gCTO/NLeMydH35if78ozgUIMMFO6s6HcFFK+i2XbGsfLBORTDjg==
   dependencies:
     tslib "^2.3.0"
 
-"@angular/forms@^22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@angular/forms/-/forms-22.3.0.tgz#6c9d0626fd0f5354efe273b3eacf87832c190f75"
-  integrity sha512-FHl4I8sYf8ZilX5a5xuxy+fmwmlOlj8oMj5z3KxhgPIMODSrMSacfHVs3cwaxxRxnsUEKRxv6mZiWRgDg17kqA==
+"@angular/forms@^22.3.4":
+  version "22.3.4"
+  resolved "https://registry.yarnpkg.com/@angular/forms/-/forms-22.3.4.tgz#3991fa070f53ccf5850eb4790fd2014d9d114973"
+  integrity sha512-H+PhQ0TL3ElGhiIYeqmOjrflmVSoq+z4NUJizUXWg9p9GIIUWaJS/t2TLcCZvU8o0W1lbvUntoTlp8rrRYjl0g==
   dependencies:
     "@standard-schema/spec" "^1.0.0"
     tslib "^2.3.0"
     zod "^4.0.10"
 
-"@angular/language-service@^22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@angular/language-service/-/language-service-22.3.0.tgz#64f3fd7bbdc7278bc35e7e9db5def33565dd93a2"
-  integrity sha512-ozBNwjuEuPv0Z23Qw6WrdOJj7gBX14OLn1oPZtbaaqGWT4ovoC8FhBStBcf9rjhzSmNWqU12ziOkeZNCJn5l6g==
+"@angular/language-service@^22.3.4":
+  version "22.3.4"
+  resolved "https://registry.yarnpkg.com/@angular/language-service/-/language-service-22.3.4.tgz#5fb6cd67e33360e77f9aac02a2e6dc3ee2f9fbe8"
+  integrity sha512-kES8gORh5fa1UL+sKzH4T7+BNHMj2+3cv/TqwR6zcbDfku+M+/qwvoPHGptUxRdcmBq6fB7HFZw7CtFnVeFt6A==
 
-"@angular/platform-browser-dynamic@^22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@angular/platform-browser-dynamic/-/platform-browser-dynamic-22.3.0.tgz#b02ffbdc98dab4d24a5af5a21bc1ef4b0c21fcae"
-  integrity sha512-Ri4LpCKmmZE+oIF02+69DoLHiiBmVajXjx/vnVpKEZTKzgovrf9yF4Iu8/HCcCe+kjlmAc6ldKeBihmDMoLBEg==
+"@angular/platform-browser-dynamic@^22.3.4":
+  version "22.3.4"
+  resolved "https://registry.yarnpkg.com/@angular/platform-browser-dynamic/-/platform-browser-dynamic-22.3.4.tgz#b0466d701185e9615c659aaf01cf6b3fd368d491"
+  integrity sha512-RE74sGcgf6WHcGxXiYdlZiSNqaRbmusQNmCEGTUB3NdWnF+QCd8Fs39MwNFxAOj6poMb5bgC00xFidSCxXrvow==
   dependencies:
     tslib "^2.3.0"
 
-"@angular/platform-browser@^22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@angular/platform-browser/-/platform-browser-22.3.0.tgz#037b5f283a8f00fdda23790136c097438ff4f5ad"
-  integrity sha512-cbDtSz7gme4EmAnl+GcWLnAloPQRFHUTm/vUW9EDRR/ahO1xWY8Y4vtB9xtxppPIEcbsrAGQzyApXoKLr/cHDg==
+"@angular/platform-browser@^22.3.4":
+  version "22.3.4"
+  resolved "https://registry.yarnpkg.com/@angular/platform-browser/-/platform-browser-22.3.4.tgz#d9061d48b7a96c604b745ece1e2aba516f5719fb"
+  integrity sha512-TUjE3rK+EgT1CGTRGcRtoQuFoge/SSdqWFUa/eAje4HU7I5bap8GdSaHlDB5ja2TeB/AqcJ/o2+tofAQD588Tw==
   dependencies:
     tslib "^2.3.0"
 
-"@angular/router@^22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@angular/router/-/router-22.3.0.tgz#6d920cbf11984a0242936bfb20a319873a1b83aa"
-  integrity sha512-YrU3YG615f7645Lqrpq6uvtrqIQpbEh9zrzdvMgB9I0oovZbeqE/mQAn+6zQR+yFJQRSbKQkk8UxcVZsVcWJyQ==
+"@angular/router@^22.3.4":
+  version "22.3.4"
+  resolved "https://registry.yarnpkg.com/@angular/router/-/router-22.3.4.tgz#2159b22dc88005856cc9ec3cd11e1b923fd30fbb"
+  integrity sha512-lUQV6dlhjk4yuEjraTLYtLl9ts/mMM1B9D/OscEFdajcysGDPC1S1Tme78PmC0kaVo837tKBJjnLmiqjQy/aBg==
   dependencies:
     tslib "^2.3.0"
 
@@ -2443,10 +2443,10 @@
   dependencies:
     "@tybys/wasm-util" "^0.10.3"
 
-"@ngtools/webpack@22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@ngtools/webpack/-/webpack-22.3.0.tgz#63c6a5ff7e0770b829d67cba61113ddd4b304035"
-  integrity sha512-heXwMJ03ztjUNzOePhdYWEeCdFG+8fQtOrC8Vdx0Q6zbfl6dkHWgooRepytGi85LyCw/8SWEQc3+miQkZ3+Owg==
+"@ngtools/webpack@22.3.2":
+  version "22.3.2"
+  resolved "https://registry.yarnpkg.com/@ngtools/webpack/-/webpack-22.3.2.tgz#b649ed1bc99b521201ebecdf85e523cb2e116cab"
+  integrity sha512-Im2IDNCr72QJe58sVr74q/NxpR4KHAZpWQoG234IgbatN4ZSROS1H2UYgqIzsl8Cv75Y5XmmrMFUM94Yv1unVg==
 
 "@noble/hashes@1.4.0":
   version "1.4.0"
@@ -3080,13 +3080,13 @@
   resolved "https://registry.yarnpkg.com/@rollup/rollup-win32-x64-msvc/-/rollup-win32-x64-msvc-4.44.0.tgz#a36e79b6ccece1533f777a1bca1f89c13f0c5f62"
   integrity sha512-Q2Mgwt+D8hd5FIPUuPDsvPR7Bguza6yTkJxspDGkZj7tBRn2y4KSWYuIXpftFSjBra76TbKerCV7rgFPQrn+wQ==
 
-"@schematics/angular@22.3.0":
-  version "22.3.0"
-  resolved "https://registry.yarnpkg.com/@schematics/angular/-/angular-22.3.0.tgz#9f84529e7df0a1579229b9c65837ae38ec0c339b"
-  integrity sha512-SqnAJfBfDHuoUMDrhMIpkIYQiDI8mgJuQC8YcEzynbWG+eIsmuS17CgYKj69J7o/9ndEQU9lIi9nAEOYDlLVKQ==
+"@schematics/angular@22.3.2":
+  version "22.3.2"
+  resolved "https://registry.yarnpkg.com/@schematics/angular/-/angular-22.3.2.tgz#b10f25da74e49b877ccfa6c688737651e1d7c75c"
+  integrity sha512-LvEHB+wu25VS6KQXfxQUZJqok/V3ZhflymXdAlBptY3a4r/RQXRJwEF5gG75yceepuYUsfZd4e04fyXqHt8jHQ==
   dependencies:
-    "@angular-devkit/core" "22.3.0"
-    "@angular-devkit/schematics" "22.3.0"
+    "@angular-devkit/core" "22.3.2"
+    "@angular-devkit/schematics" "22.3.2"
     jsonc-parser "3.3.1"
     oxc-parser "0.158.0"
     typescript "6.0.3"
