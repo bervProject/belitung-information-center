@@ -3127,7 +3127,7 @@
     "@sentry/utils" "7.120.4"
     localforage "^1.8.1"
 
-"@sentry/node@^7.36.0":
+"@sentry/node@^7.120.4":
   version "7.120.4"
   resolved "https://registry.yarnpkg.com/@sentry/node/-/node-7.120.4.tgz#a191f295eb180f7c028602b7a830811476290cc6"
   integrity sha512-qq3wZAXXj2SRWhqErnGCSJKUhPSlZ+RGnCZjhfjHpP49KNpcd9YdPTIUsFMgeyjdh6Ew6aVCv23g1hTP0CHpYw==
@@ -7416,12 +7416,12 @@ slice-ansi@^9.0.0:
     ansi-styles "^6.2.3"
     is-fullwidth-code-point "^5.1.0"
 
-snyk@^1.1309.0:
-  version "1.1309.0"
-  resolved "https://registry.yarnpkg.com/snyk/-/snyk-1.1309.0.tgz#2627eb530809fb3ebde760b8738f2973913489ab"
-  integrity sha512-55HKwR2tnG+MKFAXZdB6XP/SC5PrGUEQChJBfMC+uRBDxma8YynaRRBIeBAG0jQ91o/UaZ8s3wZgk7xSIW6Lpg==
+snyk@^1.1310.0:
+  version "1.1310.0"
+  resolved "https://registry.yarnpkg.com/snyk/-/snyk-1.1310.0.tgz#130447bda884f72c4714c844ed57ae4b2cc7224f"
+  integrity sha512-+tB1622EgWaTO+Ea6N90CKpH7KyxZuA4ugJ8C54RgXON42hUkHOFfvUc/HNNhQ1Jx3vr/VS6XsfDFigJ4DJOaw==
   dependencies:
-    "@sentry/node" "^7.36.0"
+    "@sentry/node" "^7.120.4"
     boolean "*"
     global-agent "^3.0.0"
     roarr "*"
